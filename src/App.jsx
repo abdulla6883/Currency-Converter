@@ -61,8 +61,8 @@ function App() {
           <div className='flex items-center gap-x-1'>
             <input
               type="range"
-              min={0}
-              max={1000}
+              min={4}
+              max={50}
               value={length}
               className='cursor-pointer'
               onChange={(e) => { setLength(parseInt(e.target.value)) }}
@@ -99,4 +99,6 @@ function App() {
 }
 
 export default App
+
+
 
